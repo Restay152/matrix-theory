@@ -7,9 +7,19 @@ aside,article,.refs,dialog{background:white;border-radius:13px;border:1px solid 
 aside{align-self:start;position:sticky;top:16px;display:flex;flex-direction:column;height:calc(100vh - 125px);min-height:530px;overflow:hidden}.filters{padding:17px 17px 12px}.filters input{width:100%;padding-left:37px;font-size:14px;background:#f7fafa}.search{position:relative}.search svg{position:absolute;top:12px;left:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}select{width:100%;min-width:0;padding:7px;font-size:13px;text-overflow:ellipsis}#ch{grid-column:span 2}.count{padding:0 19px 10px;color:var(--mute);font-size:13px;border-bottom:1px solid var(--line)}.link{padding:0;border:0;background:transparent;color:var(--teal);font-size:14px}.link:hover{text-decoration:underline}#list{overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#ccd8dc transparent}.item{border:0;border-left:4px solid transparent;border-bottom:1px solid #ecf0f2;border-radius:0;padding:13px 16px;width:100%;text-align:left;display:block;background:white}.item small{display:block;font-size:12px;color:var(--mute);margin-bottom:4px}.item b{font-weight:550;font-size:15px}.item:hover{background:#f6faf9}.item.active{background:var(--wash);border-left-color:var(--teal);color:#065e55}.item i{font-style:normal;float:right}.flag{color:#a45815}.nav{margin:0 0 14px;min-height:39px}.nav button{font-size:14px;padding:7px 12px}.sub{color:var(--mute);font-size:13px}.nav .sub{min-width:60px;text-align:center;font-variant-numeric:tabular-nums}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#05594e;color:white}.selected{background:var(--wash);color:var(--teal);border-color:#8cbeaf}article{padding:clamp(20px,2.3vw,40px)}.meta{font-size:14px;color:var(--mute);flex-wrap:wrap}.meta strong{color:var(--teal)}.tag{font-size:13px;padding:3px 10px;background:#eef4f6;color:#405e72;border:1px solid transparent;border-radius:5px}.tag:hover{background:var(--wash)}.tags{display:flex;gap:7px;flex-wrap:wrap}h2{font-size:clamp(21px,2vw,29px);line-height:1.45;margin:11px 0 13px;letter-spacing:.02em}.mat{display:inline-grid;vertical-align:middle;position:relative;gap:3px 12px;line-height:1.25;text-align:center;padding:3px 10px;margin:4px 3px;font:17px/1.25 "Cambria Math",serif;max-width:100%}.mat:before,.mat:after{content:'';position:absolute;top:0;bottom:0;width:5px;border:1px solid currentColor}.mat:before{left:0;border-right:0}.mat:after{right:0;border-left:0}.scan{display:block;background:white;margin:20px auto;max-width:100%;width:fit-content}.scan img{display:block;max-width:100%;height:auto}#paper{margin:21px 0 15px;padding:6px 0;border-block:1px solid #e4ebed}.actions{display:flex;gap:10px;flex-wrap:wrap}.actions button{font-size:14px}.space{flex:1}.box{line-height:1.9;padding:16px 19px;background:#f2f7f8;border-radius:9px;margin-top:16px;overflow-wrap:anywhere}.box h3,.refs h3{font-size:14px;margin:0 0 5px}.ans{background:#eaf6f1;color:#104e43}.warn{background:#fff5e7;color:#78410e}details{margin-top:14px;font-size:14px}summary{color:#476477;font-weight:550}details p{margin-top:8px;line-height:1.9;overflow-wrap:anywhere}.refs{margin-top:15px;padding:20px 26px;font-size:14px}.refs a{display:block;margin-top:5px;overflow-wrap:anywhere}.refs a span{color:var(--mute);font-size:13px}.refs h3:not(:first-child){margin-top:14px}.refs .link{margin-right:14px}.muted{font-size:13px;color:var(--mute);margin:15px 3px}.empty{margin:22px;color:var(--mute)}dialog{max-width:min(730px,94vw);max-height:88vh;padding:25px;color:var(--ink)}dialog::backdrop{background:#0e253977}dialog h2{margin:0;font-size:21px}dialog h3{margin:20px 0 7px;font-size:16px}dialog p{color:var(--mute);font-size:14px;margin:8px 0}.guide{display:grid;grid-template-columns:1fr 1fr;gap:8px}.guide button{text-align:left;padding:10px 12px;font-size:14px}.guide b{float:right;color:var(--teal)}#mobile{display:none}.wrap{min-width:0}.key{font-size:12px;color:var(--mute)}
 @media(max-width:900px){main{grid-template-columns:300px minmax(0,1fr);gap:14px;padding:0 14px}article{padding:18px}.nav .flex{gap:5px}.nav button{padding:6px 8px}.space{display:none}.actions button{padding:7px 10px}}
 @media(max-width:740px){header>div{height:62px}h1{font-size:18px}h1 small,#progress,.key{display:none}main{display:block;margin:12px auto;padding:0 11px}aside{position:static;min-height:0;height:auto;margin-bottom:12px}#list{flex:auto;max-height:40vh}#mobile{display:flex;margin:12px 0;padding:7px 12px;width:100%;justify-content:space-between}aside:not(.expanded){display:none}header button{font-size:13px;padding:6px 10px}.nav .sub{min-width:49px}.nav{margin-bottom:9px}.meta{font-size:13px;gap:6px}article{padding:15px}.refs{padding:16px}.actions{gap:7px}.actions button{font-size:13px}.nav button{font-size:13px}.guide{display:block}.guide button{width:100%;margin-bottom:5px}dialog{padding:17px}.box{padding:13px}.scan{margin:10px auto}h2{font-size:20px}}
+#mute{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:94px}
+#mute[aria-pressed="true"]{color:#a8ebd9;background:#24495a;border-color:#75b7af}
+#mute[aria-pressed="true"] .waves,#mute[aria-pressed="false"] .cross{display:none}
+@media(max-width:740px){#mute{min-width:81px;padding-inline:7px;gap:4px}}
+@media(max-width:350px){#mute{min-width:36px}#muteLabel{display:none}}
 .chapter{margin-top:5px;color:var(--teal)}.chapter span{font-size:13px;color:var(--mute)}</style></head>
 <body>
-<header><div><div class="flex"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3H3V29H8M24 3H29V29H24" fill="none" stroke="#81debf" stroke-width="2.2"/><path fill="white" d="M9 9h5v5H9zm9 0h5v5h-5zM9 18h5v5H9z"/><path fill="#81debf" d="M18 18h5v5h-5z"/></svg><h1>矩阵理论<small>历年题库</small></h1></div><div class="flex"><span id="progress"></span><button id="openGuide">考点总览 ↗</button></div></div></header>
+<header><div><div class="flex"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 3H3V29H8M24 3H29V29H24" fill="none" stroke="#81debf" stroke-width="2.2"/><path fill="white" d="M9 9h5v5H9zm9 0h5v5h-5zM9 18h5v5H9z"/><path fill="#81debf" d="M18 18h5v5h-5z"/></svg><h1>矩阵理论<small>历年题库</small></h1></div><div class="flex"><span id="progress"></span><button id="mute" type="button" aria-pressed="false" aria-label="静音" title="关闭标记音效">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5a10 10 0 0 1 0 14"/><path class="cross" d="m16 9 6 6m0-6-6 6"/>
+</svg><span id="muteLabel">静音</span></button><button id="openGuide">考点总览 ↗</button></div></div></header>
+<audio id="reviewSound" src="audio/review.mp3" preload="auto"></audio>
+<audio id="masteredSound" src="audio/mastered.mp3" preload="auto"></audio>
 <main><button id="mobile"></button>
 <aside><div class="filters"><div class="search"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#547081" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="M12 12L18 18"/></svg><input type="search" id="search" placeholder="搜题干、考点、方法或题号" aria-label="搜索题目"></div>
 <div class="grid"><select id="ch" aria-label="主章节"><option value="">全部章节</option></select><select id="year" aria-label="学年与试卷"><option value="">全部试卷</option></select><select id="type" aria-label="题型"><option value="">全部题型</option></select><select id="topic" aria-label="知识标签"><option value="">全部标签</option></select><select id="mode" aria-label="范围"><option value="">全部范围</option><option>未标记</option><option>待复习</option><option>已掌握</option><option>有校注</option><option>答案勘误</option><option>条件说明</option><option>题面说明</option><option>解答补充</option><option>版本差异</option><option>有关联题</option></select></div></div>
@@ -26,6 +36,37 @@ opts('year',allpapers.map(p=>[p,qs.find(q=>q.paper===p).year+' '+p.slice(-1)+'�
 opts('ch',db.chapters.slice(1).map((c,i)=>[i+1,'第 '+(i+1)+' 章　'+c]));
 opts('type',['填空','判断','计算','证明','综合'].map(t=>[t,t+'题']));
 opts('topic',topTags.map(([t,n])=>[t,t+' ('+n+')']));
+const muteKey='matrices.sound.muted';
+const sounds={'待复习':$('reviewSound'),'已掌握':$('masteredSound')};
+let muted=false;
+function stopFeedback(){
+  for(const clip of Object.values(sounds)){
+    clip.pause();
+    if(clip.currentTime)clip.currentTime=0;
+  }
+}
+function setMuted(value){
+  muted=value;
+  if(muted)stopFeedback();
+  $('mute').setAttribute('aria-pressed',String(muted));
+  $('mute').title=muted?'开启标记音效':'关闭标记音效';
+  $('muteLabel').textContent=muted?'已静音':'静音';
+}
+try{setMuted(localStorage.getItem(muteKey)==='1')}catch{}
+$('mute').onclick=()=>{
+  setMuted(!muted);
+  try{localStorage.setItem(muteKey,muted?'1':'0')}catch{}
+};
+window.addEventListener('storage',e=>{
+  if(e.key===muteKey||e.key===null)setMuted(e.newValue==='1');
+});
+async function playFeedback(mark){
+  stopFeedback();
+  if(muted||!mark)return;
+  try{await sounds[mark].play()}catch(error){
+    if(error.name!=='AbortError')console.warn('标记音效无法播放',error);
+  }
+}
 const storeKey='matrices.practice.v1';let marks={},persist=true;
 try{marks=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch{persist=false}
 let current=location.hash.slice(1),results=[],hint=false,answer=false;
@@ -73,7 +114,13 @@ controls.forEach(k=>$(k).addEventListener(k==='search'?'input':'change',()=>filt
 $('reset').onclick=()=>{reset();filter(true)};$('prev').onclick=()=>jump(results[results.indexOf(byId[current])-1]?.id);$('next').onclick=()=>jump(results[results.indexOf(byId[current])+1]?.id);
 $('random').onclick=()=>{let r=results.filter(q=>q.id!==current);jump(r[Math.floor(Math.random()*r.length)]?.id)};
 $('mobile').onclick=()=>document.querySelector('aside').classList.toggle('expanded');
-document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.id)jump(d.id);if(d.tag)pick('topic',d.tag);if(d.chapter)pick('ch',d.chapter);if(d.mode)pick('mode',d.mode);if('clear'in d)pick('mode','');if(d.state){if(marks[current]===d.state)delete marks[current];else marks[current]=d.state;try{localStorage.setItem(storeKey,JSON.stringify(marks))}catch{persist=false}if(['已掌握','待复习','未标记'].includes($('mode').value))filter();else render()}});
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;if(d.id)jump(d.id);if(d.tag)pick('topic',d.tag);if(d.chapter)pick('ch',d.chapter);if(d.mode)pick('mode',d.mode);if('clear'in d)pick('mode','');if(d.state){
+  if(marks[current]===d.state)delete marks[current];
+  else marks[current]=d.state;
+  playFeedback(marks[current]);
+  try{localStorage.setItem(storeKey,JSON.stringify(marks))}catch{persist=false}
+  if(['已掌握','待复习','未标记'].includes($('mode').value))filter();else render()
+}});
 $('openGuide').onclick=()=>$('guide').showModal();$('closeGuide').onclick=()=>$('guide').close();
 $('overview').innerHTML='<p>4 个学年，7 套卷，共 85 条练习。按主章节计数，每条只计一次。点击章节或标签进入练习。</p><div class="guide">'+db.chapters.slice(1).map((c,i)=>'<button data-chapter="'+(i+1)+'"><b>'+qs.filter(q=>q.chapter===i+1).length+' 题</b>'+ (i+1)+'　'+c+'</button>').join('')+'</div><h3>常考标签</h3><div class="tags">'+topTags.slice(0,22).map(([t,n])=>'<button class="tag" data-tag="'+t+'">'+t+' · '+n+'</button>').join('')+'</div><p>每题可有多个标签。重复出现的试题按卷保留。点击题目中的标签可跨卷查找。</p><h3>专题复习</h3><div class="guide"><button data-mode="有关联题">同题与同一矩阵的变式 ↗</button><button data-mode="有校注">题面、答案与条件校注 ↗</button></div><p>原图可点击放大。教材页码对应《矩阵论简明教程》第三版各小节的起始页。若原答案与整理结论不同，请先查看校注。</p>';
 window.addEventListener('hashchange',()=>jump(location.hash.slice(1)));
